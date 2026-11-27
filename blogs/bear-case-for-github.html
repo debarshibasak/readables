@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bear case for GitHub — Readables</title>
+<meta name="description" content="Tech job cuts threaten paid seats, outages give teams a reason to leave, and GitHub still pays to serve developers who can build on its free plan.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><text y=%2248%22 font-size=%2248%22>📖</text></svg>">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --fg: #1c1c1c;
+    --muted: #6b6b6b;
+    --rule: #e6e3dc;
+    --accent: #a4421a;
+    --code-bg: #f1eee7;
+    --maxw: 38rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14130f;
+      --fg: #e8e6e0;
+      --muted: #9a978f;
+      --rule: #2b2926;
+      --accent: #e08a5f;
+      --code-bg: #1f1d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Charter", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  main {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 3rem 1.5rem 6rem;
+  }
+  nav.top {
+    margin-bottom: 3rem;
+    font-size: 0.9rem;
+  }
+  nav.top a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+  nav.top a:hover { color: var(--accent); }
+  article header {
+    margin-bottom: 2.5rem;
+  }
+  article h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    margin: 0 0 0.5rem;
+  }
+  article .meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-variant-numeric: tabular-nums;
+  }
+  article p { margin: 0 0 1.2rem; }
+  article a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+  }
+  article h2 {
+    font-size: 1.25rem;
+    margin: 2.5rem 0 0.75rem;
+    letter-spacing: -0.01em;
+  }
+  article blockquote {
+    margin: 1.5rem 0;
+    padding-left: 1rem;
+    border-left: 2px solid var(--rule);
+    color: var(--muted);
+    font-style: italic;
+  }
+  article code {
+    background: var(--code-bg);
+    padding: 0.1rem 0.35rem;
+    border-radius: 3px;
+    font-size: 0.9em;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  article pre {
+    background: var(--code-bg);
+    padding: 1rem;
+    border-radius: 4px;
+    overflow-x: auto;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  article pre code {
+    background: none;
+    padding: 0;
+  }
+  article hr {
+    border: 0;
+    border-top: 1px solid var(--rule);
+    margin: 3rem 0;
+  }
+  article table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    margin: 1.5rem 0 2rem;
+  }
+  article th, article td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.6rem 0.6rem 0.6rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  article th {
+    font-weight: 600;
+    color: var(--muted);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  article .table-wrap { overflow-x: auto; }
+
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  footer h2 { margin: 0; font-size: 1rem; color: var(--fg); }
+  footer ol { margin: 0.5rem 0 1.5rem; padding-left: 1.6rem; }
+  footer a { color: var(--muted); }
+  footer a:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <nav class="top"><a href="../index.html">← all posts</a></nav>
+
+  <article>
+    <header>
+      <h1>Bear case for GitHub</h1>
+      <div class="meta"><time datetime="2026-11-28">November 28, 2026</time></div>
+    </header>
+
+    <p>As job losses mount in tech and outages disrupt GitHub’s service, we argue that GitHub is losing value even as more people use it. AI can bring in a new generation of developers who have every reason to stay on the free plan. Meanwhile, each employer-funded seat that disappears takes subscription revenue with it.</p>
+
+    <p>U.S.-based technology employers announced 171,501 job cuts across all roles in the first ten months of 2026, up 21% from a year earlier.<sup><a href="#source-1" aria-label="Source 1, October 2026 job cuts report">1</a></sup> A November working paper studied GitHub Copilot adoption across 5,414 firms. Among companies that adopted Copilot because of a scheduled purchasing review, the authors estimate that quarterly technical hiring was 29% lower after a year than it otherwise would have been. They found no detectable effect on departures or total technical headcount.<sup><a href="#source-2" aria-label="Source 2, AI-Assisted Programming and Labor Demand">2</a></sup></p>
+
+    <p>Suppose a team buys Claude Code or Codex directly and puts off its next engineering hire. GitHub can host every commit while another company gets the subscription and GitHub misses a seat it might have sold.</p>
+
+    <p>In April, Ghostty’s maintainer announced that the project would leave GitHub, citing an Actions outage that had blocked pull request review for roughly two hours.<sup><a href="#source-3" aria-label="Source 3, Ghostty Is Leaving GitHub">3</a></sup> On August 17, a GitHub outage lasting 7 hours and 47 minutes disrupted authentication, pull requests, and Actions.<sup><a href="#source-4" aria-label="Source 4, GitHub’s August outage report">4</a></sup> GitHub recorded eight more incidents that degraded service in October.<sup><a href="#source-5" aria-label="Source 5, GitHub’s October availability report">5</a></sup></p>
+
+    <p>Developers used 11.5 billion free Actions minutes on public projects in 2025.<sup><a href="#source-6" aria-label="Source 6, GitHub’s Actions usage figures">6</a></sup> If free users run more tests while employers buy fewer seats, GitHub has more compute to cover with each subscription dollar. In October, Microsoft said credit consumption for GitHub’s agent features had more than doubled since usage-based billing began.<sup><a href="#source-7" aria-label="Source 7, Microsoft’s October earnings call">7</a></sup> Microsoft’s financial statements group GitHub with other businesses, leaving its standalone margin and valuation unclear.<sup><a href="#source-8" aria-label="Source 8, Microsoft’s annual report">8</a></sup></p>
+
+    <p>Take ten engineers on GitHub’s $4-per-user monthly Team plan.<sup><a href="#source-9" aria-label="Source 9, GitHub’s plan pricing">9</a></sup> If their employer drops two seats at renewal, the base bill falls from $40 to $32. Collecting the original $40 would require a 25% price increase for a team already cutting costs.</p>
+
+    <p>In December 2025, GitHub proposed a $0.002-per-minute fee for Actions jobs that customers ran on their own machines in private repositories. After customers pushed back, GitHub postponed the charge.<sup><a href="#source-10" aria-label="Source 10, GitHub’s pricing update">10</a></sup></p>
+  </article>
+
+  <footer>
+    <h2>Sources</h2>
+    <ol>
+      <li id="source-1"><a href="https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/">October 2026 job cuts report</a></li>
+      <li id="source-2"><a href="https://arxiv.org/abs/2611.31083">AI-Assisted Programming and Labor Demand</a></li>
+      <li id="source-3"><a href="https://mitchellh.com/writing/ghostty-leaving-github">Ghostty Is Leaving GitHub</a></li>
+      <li id="source-4"><a href="https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead/">GitHub’s August outage report</a></li>
+      <li id="source-5"><a href="https://github.blog/news-insights/company-news/github-availability-report-october-2026/">GitHub’s October availability report</a></li>
+      <li id="source-6"><a href="https://github.com/resources/insights/2026-pricing-changes-for-github-actions">GitHub’s Actions usage figures</a></li>
+      <li id="source-7"><a href="https://www.microsoft.com/en-us/Investor/events/fy-2027/earnings-fy-2027-q1">Microsoft’s October earnings call</a></li>
+      <li id="source-8"><a href="https://www.microsoft.com/investor/reports/ar26/">Microsoft’s annual report</a></li>
+      <li id="source-9"><a href="https://github.com/pricing">GitHub’s plan pricing</a></li>
+      <li id="source-10"><a href="https://github.blog/changelog/2025-12-16-coming-soon-simpler-pricing-and-a-better-experience-for-github-actions/">GitHub’s pricing update</a></li>
+    </ol>
+    <a href="../index.html">← all posts</a>
+  </footer>
+</main>
+</body>
+</html>
